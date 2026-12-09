@@ -41,7 +41,7 @@ with st.sidebar:
         model = st.text_input("Gemini model", "gemini-2.5-flash")
     else:
         api_key = st.text_input("Groq API key", type="password", help="Get a key from Groq Console.")
-        model = st.text_input("Groq model", "llama-3.3-70b-versatile")
+        model = st.text_input("Groq model", "openai/gpt-oss-120b")
     st.caption("Keys are used for your current session. Do not share them.")
     st.divider()
     uploaded = st.file_uploader(
