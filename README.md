@@ -1,0 +1,1 @@
+# stdudymind_ai
